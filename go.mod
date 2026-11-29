@@ -1,4 +1,4 @@
-module github.com/maria-orkosi/byoc-go-chi
+module github.com/Assimetria/byoc-go-chi
 
 go 1.23
 
