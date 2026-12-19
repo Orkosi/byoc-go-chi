@@ -9,7 +9,7 @@ import (
 	"os"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/Assimetria/byoc-go-chi/internal/weather"
+	"github.com/Orkosi/byoc-go-chi/internal/weather"
 )
 
 func main() {
